@@ -606,5 +606,6 @@ document.addEventListener('DOMContentLoaded', function () {
   }));
 })();
 </script>
+<script>/* temporary: ?lite=1 loads the lighter hero encodes for comparison */if(/[?&]lite=1/.test(location.search))document.querySelectorAll('video[src*="media/hero-"]').forEach(function(v){v.src=v.getAttribute("src").replace("media/hero-","media/lite/hero-");v.load();v.play().catch(function(){})});</script>
 </body></html>
 <script async data-explicit-opt-in="true" data-deployment-id="dpl_6N8CqnpXVc5hbWHXJGEid6mdvsNx" src="https://vercel.live/_next-live/feedback/feedback.js"></script>
